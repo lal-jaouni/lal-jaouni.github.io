@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About | Laith Al-Jaouni</title>
-  <meta name="description" content="Data engineer and ML specialist. From tissue engineering and lab automation to clinical AI and physiological signal processing. DARPA Triage Challenge, FDA regulatory awareness.">
+  <meta name="description" content="Machine learning researcher and engineer. From tissue engineering and lab automation to clinical ML and physiological signal processing.">
+  <meta property="og:title" content="About | Laith Al-Jaouni">
+  <meta property="og:description" content="Machine learning researcher and engineer. From tissue engineering and lab automation to clinical ML and physiological signal processing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lal-jaouni.github.io/about.html">
+  <meta property="og:image" content="https://lal-jaouni.github.io/assets/images/headshot.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +24,6 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" class="active">About</a></li>
         <li><a href="projects/index.html">Projects</a></li>
-        <li><a href="blog/index.html">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <button class="nav__toggle" aria-label="Toggle navigation">
@@ -89,9 +93,9 @@
         <div style="padding:var(--space-xl);background:white;border-radius:var(--border-radius);border-left:4px solid var(--accent)">
           <p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gray-400);margin-bottom:var(--space-xs)">Phase 4</p>
           <h3 style="margin-top:0">ML / AI</h3>
-          <p style="font-size:0.85rem;color:var(--gray-400);margin-bottom:var(--space-sm)">MSAI Labs (DARPA-funded) &middot; 2026&ndash;Present</p>
+          <p style="font-size:0.85rem;color:var(--gray-400);margin-bottom:var(--space-sm)">MSAI Labs (contractor, DARPA program) &middot; 2026&ndash;Present</p>
           <p>
-            I'm now working in machine learning full-time. On a DARPA-funded team at MSAI Labs, I process multi-modal clinical data from multiple trauma centers, engineer features from physiological waveforms and EHR tables, and train models that predict life-saving interventions in real time. The signal processing, data engineering, and domain knowledge from every previous phase shows up in this work daily.
+            Since January 2026 I have also worked as an ML contractor at MSAI Labs on DARPA's trauma triage program. On a five-person team, I process multi-modal clinical data from multiple trauma centers, engineer features from physiological waveforms and EHR tables, and train models that predict life-saving interventions in real time. The signal processing, data engineering, and domain knowledge from every previous phase shows up in this work daily.
           </p>
           <p style="font-size:0.85rem;color:var(--gray-500)"><strong>Skills:</strong> PyTorch, LightGBM, Optuna, SHAP, wavelet analysis, transfer learning, AWS SageMaker GPU training</p>
         </div>
@@ -111,7 +115,7 @@
         <div class="skill-category">
           <h3 class="skill-category__title">Clinical ML Evaluation &amp; Validation</h3>
           <p class="skill-category__items">
-            Prevalence-normalized evaluation for rare clinical events, ICD-compliant temporal scoring, multi-site data harmonization, model explainability for clinical deployment, clinical validation protocols, awareness of FDA SaMD pathways
+            Prevalence-normalized evaluation for rare clinical events, ICD-compliant temporal scoring, multi-site data harmonization, model explainability for clinical deployment
           </p>
         </div>
         <div class="skill-category">
@@ -136,12 +140,6 @@
           <h3 class="skill-category__title">Production ML &amp; MLOps</h3>
           <p class="skill-category__items">
             PyTorch, LightGBM/XGBoost/CatBoost, Bayesian HPO (Optuna), SHAP explainability, transfer learning, MLflow experiment tracking, Docker, AWS SageMaker (GPU training), GitHub Actions CI/CD, reproducible config-driven pipelines
-          </p>
-        </div>
-        <div class="skill-category">
-          <h3 class="skill-category__title">Clinical RAG &amp; Safety</h3>
-          <p class="skill-category__items">
-            Retrieval-augmented generation for clinical evidence, hybrid retrieval (embeddings + BM25 via reciprocal rank fusion), source grounding verification, hallucination detection, confidence scoring, safety guardrails, pgvector, PubMedBERT
           </p>
         </div>
         <div class="skill-category">
@@ -172,7 +170,7 @@
         </div>
         <div>
           <h3 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:var(--space-sm)">Healthcare / Clinical</h3>
-          <p style="font-size:0.9rem;line-height:1.6">EHR feature engineering, clinical ML evaluation (AUPRC, AUROC), FDA SaMD pathways, IEC 62304, hemodynamic physiology, trauma triage, multi-site data harmonization</p>
+          <p style="font-size:0.9rem;line-height:1.6">EHR feature engineering, clinical ML evaluation (AUPRC, AUROC), hemodynamic physiology, trauma triage, multi-site data harmonization</p>
         </div>
         <div>
           <h3 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:var(--space-sm)">Data Engineering</h3>
@@ -195,8 +193,8 @@
           <p style="font-size:0.9rem;line-height:1.6">AWS (SageMaker GPU training, S3), Docker, GitHub Actions CI/CD, MLflow experiment tracking, reproducible config-driven ML pipelines</p>
         </div>
         <div>
-          <h3 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:var(--space-sm)">Clinical RAG</h3>
-          <p style="font-size:0.9rem;line-height:1.6">LangChain, pgvector, PubMedBERT, Ollama (local LLM), hallucination detection, source grounding, confidence scoring, safety guardrails for clinical deployment</p>
+          <h3 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin-bottom:var(--space-sm)">LLM &amp; Retrieval</h3>
+          <p style="font-size:0.9rem;line-height:1.6">Keyword and dense retrieval (BM25, biomedical embeddings), retrieval evaluation, local LLM inference (Ollama), structured outputs</p>
         </div>
       </div>
     </div>
@@ -211,11 +209,11 @@
       </div>
       <ul class="timeline">
         <li class="timeline__item">
-          <p class="timeline__role">ML Research Engineer</p>
-          <p class="timeline__company">MSAI Labs (DARPA-funded)</p>
+          <p class="timeline__role">ML Researcher (contractor)</p>
+          <p class="timeline__company">MSAI Labs, on DARPA's trauma triage program</p>
           <p class="timeline__dates">January 2026 &ndash; Present</p>
           <p class="timeline__desc">
-            ML development for the DARPA Triage Challenge. Built end-to-end pipelines for
+            Five-person team. Built pipelines for
             physiological signal processing, feature engineering, and
             intervention prediction from streaming clinical data. Multi-site data harmonization,
             transfer learning, Bayesian HPO, explainable AI.
@@ -298,7 +296,7 @@
   <section class="section section--alt">
     <div class="container">
       <div class="section__header">
-        <p class="section__label">Research &amp; Writing</p>
+        <p class="section__label">Research</p>
         <h2 class="section__title">Selected Work</h2>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));gap:var(--space-xl)">
@@ -316,26 +314,14 @@
         </div>
 
         <div style="padding:var(--space-xl);background:white;border-radius:var(--border-radius);border-left:4px solid var(--accent)">
-          <p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gray-400);margin-bottom:var(--space-xs)">Competition</p>
-          <h3 style="margin-top:0">DARPA Triage Challenge</h3>
+          <p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gray-400);margin-bottom:var(--space-xs)">Clinical ML</p>
+          <h3 style="margin-top:0">DARPA Trauma Triage Program</h3>
           <p style="font-size:0.85rem;color:var(--gray-400);margin-bottom:var(--space-sm)">MSAI Labs &middot; 2026 &ndash; Present</p>
           <p>
-            Competing on a five-person team building ML models that predict life-saving interventions from streaming physiological data recorded during trauma resuscitation. Processing multi-modal clinical data spanning multiple hospital sites with differing schemas.
+            ML contractor on a five-person team building models that predict life-saving interventions from streaming physiological data recorded during trauma resuscitation. Processing multi-modal clinical data spanning multiple hospital sites with differing schemas.
           </p>
           <p style="font-size:0.85rem;color:var(--gray-500)">
             Multi-modal biosignal processing, real-time intervention prediction, multi-site data harmonization
-          </p>
-        </div>
-
-        <div style="padding:var(--space-xl);background:white;border-radius:var(--border-radius);border-left:4px solid var(--accent)">
-          <p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gray-400);margin-bottom:var(--space-xs)">Technical Writing</p>
-          <h3 style="margin-top:0"><a href="blog/clinical-rag-safety.html" style="color:inherit;text-decoration:none">Why Open-Source RAG Fails in Clinical Settings</a></h3>
-          <p style="font-size:0.85rem;color:var(--gray-400);margin-bottom:var(--space-sm)">Blog &middot; 2026</p>
-          <p>
-            A breakdown of where standard retrieval-augmented generation falls short when applied to clinical evidence retrieval, and the architectural decisions needed to bring hallucination rates below clinical safety thresholds.
-          </p>
-          <p style="font-size:0.85rem;color:var(--gray-500)">
-            Domain-specific embeddings, source grounding verification, confidence scoring, safety guardrails
           </p>
         </div>
 
@@ -352,7 +338,6 @@
       </p>
       <div>
         <a href="mailto:laith.aljaouni@gmail.com" class="btn btn--primary">Get in Touch</a>
-        <a href="resume.html" class="btn btn--outline">Resume</a>
         <a href="https://linkedin.com/in/laith-al-jaouni-7135151ab" class="btn btn--outline" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>

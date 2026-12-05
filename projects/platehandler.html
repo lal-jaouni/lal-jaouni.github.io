@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PlateHandler Motion Control | Laith Al-Jaouni</title>
-  <meta name="description" content="5-axis embedded motion control system for laboratory plate handling with H-Bot kinematics, collision detection, and PyQt5 operator interface.">
+  <meta name="description" content="5-axis embedded motion control for laboratory plate handling: ESP32 firmware, H-Bot kinematics, collision detection and a PyQt5 operator interface.">
+  <meta property="og:title" content="PlateHandler Motion Control | Laith Al-Jaouni">
+  <meta property="og:description" content="5-axis embedded motion control for laboratory plate handling: ESP32 firmware, H-Bot kinematics, collision detection and a PyQt5 operator interface.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lal-jaouni.github.io/projects/platehandler.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +23,6 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="../about.html">About</a></li>
         <li><a href="index.html" class="active">Projects</a></li>
-        <li><a href="../blog/index.html">Blog</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
       <button class="nav__toggle" aria-label="Toggle navigation">
@@ -159,11 +162,11 @@
 
         <h2>Why This Matters</h2>
         <p>
-          Embedded systems in regulated environments demand a different kind of rigor. There's no
+          Embedded systems that move physical hardware demand a different kind of rigor. There's no
           debugger stepping through a motor in motion, no rollback on a collision. Every motion
           command must be validated before it executes, and the safety system has to work at every
-          level independently. The layered abstraction approach -- the same firmware runs unchanged
-          whether jogging an axis by hand or executing a scripted pick-and-place sequence -- is
+          level independently. The layered abstraction approach, the same firmware runs unchanged
+          whether jogging an axis by hand or executing a scripted pick-and-place sequence, is
           the same principle that makes clinical ML pipelines maintainable at scale.
         </p>
 

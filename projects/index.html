@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | Laith Al-Jaouni</title>
-  <meta name="description" content="Selected projects: clinical ML, lab automation, data engineering, tissue engineering research, embedded systems, and AI platforms.">
+  <meta name="description" content="Selected projects: clinical ML for DARPA's trauma triage program, lab data platform, embedded motion control and tissue engineering research.">
+  <meta property="og:title" content="Projects | Laith Al-Jaouni">
+  <meta property="og:description" content="Selected projects: clinical ML for DARPA's trauma triage program, lab data platform, embedded motion control and tissue engineering research.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lal-jaouni.github.io/projects/index.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +23,6 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="../about.html">About</a></li>
         <li><a href="index.html" class="active">Projects</a></li>
-        <li><a href="../blog/index.html">Blog</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
       <button class="nav__toggle" aria-label="Toggle navigation">
@@ -34,12 +37,12 @@
         <p class="section__label">Projects</p>
         <h1 class="section__title">Things I've Built</h1>
         <p class="section__desc">
-          From clinical ML to embedded firmware -- a curated selection spanning healthcare AI,
+          From clinical ML to embedded firmware: a curated selection spanning healthcare AI,
           lab automation, data engineering, and scientific research.
         </p>
       </div>
 
-      <div class="projects-grid">
+      <div class="projects-grid projects-grid--four">
 
         <!-- DARPA Triage Challenge -->
         <a href="darpa-triage.html" class="project-card" style="text-decoration:none;color:inherit">
@@ -60,34 +63,14 @@
               <span class="tag tag--green">Healthcare AI</span>
               <span class="tag tag--navy">DARPA</span>
             </div>
-            <h3 class="project-card__title">DARPA Triage Challenge</h3>
+            <h3 class="project-card__title">Clinical ML for DARPA's Trauma Triage Program</h3>
             <p class="project-card__desc">
-              End-to-end ML pipeline predicting life-saving interventions
-              from streaming multi-modal physiological data across multiple trauma centers.
+              ML contractor on a five-person team predicting life-saving interventions for trauma patients from physiological waveforms and hospital records across multiple trauma centers.
             </p>
             <p class="project-card__metric">Multi-site harmonization &middot; Neural architectures &middot; Physics-informed modeling</p>
           </div>
         </a>
 
-        <!-- Clinical RAG Assistant -->
-        <a href="clinical-rag.html" class="project-card" style="text-decoration:none;color:inherit">
-          <div class="project-card__img" style="background:linear-gradient(135deg, #0f1221 0%, #1a1f36 50%, #4a7cf7 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
-            <svg width="160" height="80" viewBox="0 0 160 80" fill="none" style="opacity:0.2"><rect x="12" y="10" width="32" height="35" rx="3" stroke="#fff" stroke-width="1.5"/><rect x="55" y="10" width="32" height="35" rx="3" stroke="#4a7cf7" stroke-width="1.5"/><rect x="98" y="10" width="32" height="35" rx="3" stroke="#10b981" stroke-width="1.5"/><path d="M28 50 L28 65 M71 50 L71 65 M114 50 L114 65" stroke="#fff" stroke-width="1" stroke-dasharray="2 2"/><circle cx="28" cy="70" r="2" fill="#4a7cf7"/><circle cx="71" cy="70" r="2" fill="#10b981"/><circle cx="114" cy="70" r="2" fill="#fff"/></svg>
-            <span style="position:absolute;bottom:12px;right:16px;color:rgba(255,255,255,0.5);font-size:0.7rem;letter-spacing:0.05em">CLINICAL SAFETY</span>
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">Healthcare AI</span>
-              <span class="tag tag--green">Clinical ML</span>
-              <span class="tag tag--navy">Full-Stack</span>
-            </div>
-            <h3 class="project-card__title">Clinical RAG Assistant</h3>
-            <p class="project-card__desc">
-              Production-grade retrieval-augmented generation system with 4-layer safety guardrails for clinical evidence retrieval. Local inference, domain-specific embeddings, source grounding verification.
-            </p>
-            <p class="project-card__metric">PubMedBERT + BM25 hybrid retrieval &middot; Source grounding verification &middot; 4-layer safety pipeline</p>
-          </div>
-        </a>
 
         <!-- Bioassay LIMS -->
         <a href="bioassay-lims.html" class="project-card" style="text-decoration:none;color:inherit">
@@ -106,7 +89,7 @@
               Laboratory information management system with computational image processing
               pipeline for bioassay experiments. Protocol to result, tracked end-to-end.
             </p>
-            <p class="project-card__metric">FastAPI + PostgreSQL &middot; Numba JIT (20-100x) &middot; Cross-team adoption</p>
+            <p class="project-card__metric">FastAPI + React &middot; Numba JIT (20-100x) &middot; Sole developer</p>
           </div>
         </a>
 
@@ -125,6 +108,26 @@
               environment after simulated concussion injuries.
             </p>
             <p class="project-card__metric">AFM &middot; Rheology &middot; Immunofluorescence &middot; NSF Funded</p>
+          </div>
+        </a>
+
+        <!-- PlateHandler -->
+        <a href="platehandler.html" class="project-card" style="text-decoration:none;color:inherit">
+          <div class="project-card__img" style="background:linear-gradient(135deg, #0f1221 0%, #1a1f36 55%, #4a7cf7 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+            <svg width="160" height="80" viewBox="0 0 160 80" fill="none" style="opacity:0.3"><rect x="20" y="15" width="120" height="50" rx="4" stroke="#fff" stroke-width="1.2"/><line x1="20" y1="40" x2="140" y2="40" stroke="#fff" stroke-width="0.6" stroke-dasharray="3 3"/><line x1="80" y1="15" x2="80" y2="65" stroke="#fff" stroke-width="0.6" stroke-dasharray="3 3"/><rect x="68" y="30" width="24" height="20" rx="2" stroke="#10b981" stroke-width="1.5"/><circle cx="20" cy="15" r="3" fill="#4a7cf7"/><circle cx="140" cy="15" r="3" fill="#4a7cf7"/></svg>
+            <span style="position:absolute;bottom:12px;right:16px;color:rgba(255,255,255,0.5);font-size:0.7rem;letter-spacing:0.05em">EMBEDDED MOTION CONTROL</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag tag--navy">Embedded</span>
+              <span class="tag">Lab Automation</span>
+              <span class="tag tag--green">C++ / Python</span>
+            </div>
+            <h3 class="project-card__title">PlateHandler Motion Control</h3>
+            <p class="project-card__desc">
+              5-axis motion control for laboratory plate handling: ESP32 firmware with H-Bot kinematics, collision detection and a desktop operator interface.
+            </p>
+            <p class="project-card__metric">ESP32 / C++ firmware &middot; Kinematics &middot; Sole developer</p>
           </div>
         </a>
 

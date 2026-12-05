@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DARPA Triage Challenge | Laith Al-Jaouni</title>
-  <meta name="description" content="ML pipeline predicting life-saving interventions from streaming multi-modal physiological data across multiple trauma centers for the DARPA Triage Challenge.">
+  <title>Clinical ML for DARPA's Trauma Triage Program | Laith Al-Jaouni</title>
+  <meta name="description" content="ML contractor on a five-person team predicting life-saving interventions for trauma patients from physiological waveforms and clinical records, DARPA trauma triage program.">
+  <meta property="og:title" content="Clinical ML for DARPA's Trauma Triage Program | Laith Al-Jaouni">
+  <meta property="og:description" content="ML contractor on a five-person team predicting life-saving interventions for trauma patients from physiological waveforms and clinical records, DARPA trauma triage program.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lal-jaouni.github.io/projects/darpa-triage.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +23,6 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="../about.html">About</a></li>
         <li><a href="index.html" class="active">Projects</a></li>
-        <li><a href="../blog/index.html">Blog</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
       <button class="nav__toggle" aria-label="Toggle navigation">
@@ -32,7 +35,7 @@
   <section class="project-hero">
     <div class="container">
       <a href="index.html" class="project-hero__back">&larr; All Projects</a>
-      <h1 class="project-hero__title">DARPA Triage Challenge</h1>
+      <h1 class="project-hero__title">Clinical ML for DARPA's Trauma Triage Program</h1>
       <p class="project-hero__subtitle">
         Predicting which life-saving interventions a trauma patient will need from streaming
         multi-modal physiological data and clinical records, before the interventions become emergencies.
@@ -40,11 +43,11 @@
       <div class="project-hero__meta">
         <div class="project-meta__item">
           <strong>Role</strong>
-          ML Research Engineer
+          ML Researcher (contractor)
         </div>
         <div class="project-meta__item">
           <strong>Team</strong>
-          MSAI Labs (DARPA-funded)
+          MSAI Labs, five people
         </div>
         <div class="project-meta__item">
           <strong>Duration</strong>
@@ -70,10 +73,10 @@
         <h2>The Problem</h2>
         <p>
           In trauma care, the first hours determine survival. Clinicians must rapidly decide which
-          life-saving interventions a patient needs -- from airway management and damage control
+          life-saving interventions a patient needs, from airway management and damage control
           procedures to medications and vascular access. The
           <a href="https://triagechallenge.darpa.mil/" target="_blank" rel="noopener">DARPA Triage Challenge</a>
-          asks whether machine learning can predict these interventions from streaming multi-modal
+          program asks whether machine learning can predict these interventions from streaming multi-modal
           physiological data before they become emergencies.
         </p>
         <p>
@@ -83,43 +86,31 @@
           recording conventions and schemas.
         </p>
 
-        <h2>Key Results</h2>
+        <h2>At a Glance</h2>
         <table style="width:100%;border-collapse:collapse;margin:var(--space-lg) 0">
-          <tr style="border-bottom:2px solid var(--gray-200)">
-            <th style="text-align:left;padding:0.75rem 1rem">Metric</th>
-            <th style="text-align:left;padding:0.75rem 1rem">Result</th>
+          <tr style="border-bottom:1px solid var(--gray-100)">
+            <td style="padding:0.75rem 1rem"><strong>Patient coverage</strong></td>
+            <td style="padding:0.75rem 1rem">94% of patients usable, versus 60% with traditional hard quality gating</td>
           </tr>
           <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Data Scale</strong></td>
-            <td style="padding:0.75rem 1rem">Multi-modal clinical data across multiple trauma centers</td>
+            <td style="padding:0.75rem 1rem"><strong>Transfer learning</strong></td>
+            <td style="padding:0.75rem 1rem">Waveform model pre-trained on 5M+ external physiological segments</td>
           </tr>
           <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Feature Engineering</strong></td>
-            <td style="padding:0.75rem 1rem">12 feature families from physiological waveforms and EHR</td>
+            <td style="padding:0.75rem 1rem"><strong>Streaming</strong></td>
+            <td style="padding:0.75rem 1rem">Real-time prediction within the program's latency budget</td>
           </tr>
           <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Transfer Learning</strong></td>
-            <td style="padding:0.75rem 1rem">Pre-trained on 5M+ external physiological segments</td>
+            <td style="padding:0.75rem 1rem"><strong>Data problems caught</strong></td>
+            <td style="padding:0.75rem 1rem">Temporal misalignment between sensors, leakage in an EHR baseline, and signal aliasing across sites, each found and corrected before results were trusted</td>
           </tr>
           <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Blood Pressure Accuracy</strong></td>
-            <td style="padding:0.75rem 1rem">Meets AAMI clinical standards</td>
-          </tr>
-          <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Patient Coverage</strong></td>
-            <td style="padding:0.75rem 1rem">94% (vs 60% with traditional quality gating)</td>
-          </tr>
-          <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Streaming Latency</strong></td>
-            <td style="padding:0.75rem 1rem">Real-time prediction, well under latency budget</td>
-          </tr>
-          <tr>
-            <td style="padding:0.75rem 1rem"><strong>Experiment Scale</strong></td>
-            <td style="padding:0.75rem 1rem">Systematic experiments across multiple research objectives</td>
+            <td style="padding:0.75rem 1rem"><strong>Features</strong></td>
+            <td style="padding:0.75rem 1rem">12 feature families from physiological waveforms and EHR tables</td>
           </tr>
         </table>
 
-        <h2>What I Built</h2>
+        <h2>My Work</h2>
 
         <h3>Signal Processing Pipeline</h3>
         <p>
@@ -131,7 +122,7 @@
           A critical early discovery: ICU sensors connect at different times, creating significant
           temporal misalignment between signals in the same recording session. Fixing
           this with chunk-by-chunk timestamp intersection was the single largest performance gain
-          of the project -- larger than any architecture change.
+          of the project, larger than any architecture change.
         </p>
         <p>
           Rather than discarding noisy segments (which loses the sickest patients), I built a
@@ -192,7 +183,7 @@
         <p>
           Built a stateful streaming predictor that processes physiological segments in
           real time, maintaining patient state across a rolling window. Achieves real-time
-          prediction well within the challenge's latency budget.
+          prediction within the program's latency budget.
         </p>
 
         <h2>Technical Differentiators</h2>
@@ -281,7 +272,7 @@
             <h3 class="skill-category__title">Clinical Evaluation</h3>
             <p class="skill-category__items">
               AUPRC, AUROC, PNAP (prevalence-normalized),
-              ICD-compliant scoring, AAMI BP standards
+              ICD-compliant scoring
             </p>
           </div>
         </div>
@@ -290,7 +281,7 @@
         <p>
           Triage decisions currently depend on a clinician's experience and a handful of vital signs.
           These models give first responders and ICU teams an early warning system backed by thousands
-          of similar cases and continuous physiological monitoring -- especially critical in mass
+          of similar cases and continuous physiological monitoring, especially critical in mass
           casualty events where experienced clinicians are spread thin.
         </p>
         <p>
