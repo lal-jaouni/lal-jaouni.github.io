@@ -70,6 +70,15 @@
     <div class="container">
       <div class="project-content">
 
+        <figure style="margin-top:0">
+          <div id="trauma-monitor" style="box-shadow:var(--shadow-md);border-radius:12px"></div>
+          <figcaption>
+            Illustration of the idea: bedside signals stream in and the predicted need for each
+            intervention updates. The waveforms replay public intensive-care data and the risk
+            values are scripted, not model output.
+          </figcaption>
+        </figure>
+
         <h2>The Problem</h2>
         <p>
           In trauma care, the first hours determine survival. Clinicians must rapidly decide which
@@ -89,8 +98,8 @@
         <h2>At a Glance</h2>
         <table style="width:100%;border-collapse:collapse;margin:var(--space-lg) 0">
           <tr style="border-bottom:1px solid var(--gray-100)">
-            <td style="padding:0.75rem 1rem"><strong>Patient coverage</strong></td>
-            <td style="padding:0.75rem 1rem">94% of patients usable, versus 60% with traditional hard quality gating</td>
+            <td style="padding:0.75rem 1rem"><strong>Versus clinical rules</strong></td>
+            <td style="padding:0.75rem 1rem">At the same number of false alarms, caught 40 more of every 100 transfusions in advance than the standard bleeding score</td>
           </tr>
           <tr style="border-bottom:1px solid var(--gray-100)">
             <td style="padding:0.75rem 1rem"><strong>Transfer learning</strong></td>
@@ -126,8 +135,8 @@
         </p>
         <p>
           Rather than discarding noisy segments (which loses the sickest patients), I built a
-          7-metric continuous quality scoring system and fed quality scores as model inputs. This
-          recovered patient coverage from 60% to 94% while maintaining prediction accuracy.
+          7-metric continuous quality scoring system and fed quality scores as model inputs, so
+          patients with imperfect signals stayed in the dataset.
         </p>
 
         <h3>Feature Engineering</h3>
@@ -151,7 +160,7 @@
         <p>
           A multi-phase feature selection pipeline (mutual information filtering, correlation
           clustering, SHAP stability analysis, permutation importance validation) reduced the full
-          feature set to 22&ndash;40 validated clusters per prediction target.
+          feature set to a small validated group for each prediction target.
         </p>
 
         <h3>Transfer Learning for Waveform Prediction</h3>
@@ -199,7 +208,7 @@
             <h3 style="margin-top:0">Quality as Features</h3>
             <p style="margin-bottom:0">
               Signal quality scores fed as continuous model inputs rather than binary discard gates,
-              dramatically improving patient coverage over traditional quality gating.
+              so noisy but usable recordings stay in the dataset.
             </p>
           </div>
           <div style="padding:var(--space-lg);background:var(--gray-50);border-radius:var(--border-radius)">
@@ -294,9 +303,11 @@
           separates useful healthcare AI from academic benchmarks.
         </p>
         <p style="font-size:0.8rem;color:var(--gray-400)">
-          The project thumbnail is an illustration. Its ECG and pulse oximeter traces come from the
+          The animation at the top of this page and the project thumbnail are illustrations. Their
+          ECG, pulse oximeter and arterial pressure traces come from the
           <a href="https://physionet.org/content/bidmc/" target="_blank" rel="noopener">BIDMC PPG and Respiration Dataset</a>
-          on PhysioNet (Pimentel et al., 2017); the risk values are not model output.
+          on PhysioNet (Pimentel et al., 2017). The blood pressure trace is the measured arterial line,
+          standing in for a model estimate, and the risk values are not model output.
         </p>
 
       </div>
@@ -315,5 +326,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/trauma-monitor.js"></script>
 </body>
 </html>
